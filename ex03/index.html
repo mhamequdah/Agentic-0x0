@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>AI in the Classroom: Promise, Peril, and the Evolving Role of Educators</p>
+            <br>
+            <p>Artificial intelligence is reshaping education by delivering tools that can clarify complex topics, field student queries, and tailor instruction to individual needs. At the same time, the rapid adoption of conversational models such as ChatGPT raises questions about academic integrity, learner dependence, and the future function of teachers. This article examines the dual‑edged impact of AI on learning environments.</p>
+            <br>
+            <p>Generative language models are being integrated into learning platforms as on‑demand tutors. By parsing natural language, they can break down difficult concepts into step‑by‑step explanations, generate examples, and provide instant feedback on assignments. The speed and scalability of these interactions allow students to access support outside traditional classroom hours, effectively extending the learning window.</p>
+            <br>
+            <p>Beyond ad‑hoc assistance, AI enables a degree of personalization previously unattainable at scale. Adaptive algorithms analyze a learner’s performance data and adjust content difficulty, pacing, and presentation style to match individual strengths and gaps. This data‑driven approach promises to reduce the “one‑size‑fits‑all” model that often leaves advanced students unchallenged and struggling learners behind.</p>
+            <br>
+            <p>However, the same accessibility that empowers learners also amplifies the risk of academic dishonesty. Easy generation of essays, problem solutions, and code snippets can blur the line between student effort and machine output. Institutions are grappling with how to verify originality and teach responsible use, while educators worry that overreliance on AI may erode critical thinking and problem‑solving skills.</p>
+            <br>
+            <p>The shifting landscape compels teachers to rethink their core responsibilities. Rather than being the sole source of knowledge, educators are increasingly positioned as facilitators who curate AI‑generated content, teach evaluation criteria, and foster metacognitive skills. Professional development programs are emerging to equip teachers with the expertise needed to integrate AI ethically and effectively into curricula.</p>
+            <br>
+            <p>“We have to become guides rather than gatekeepers, helping students learn how to think critically about the answers they receive from AI.” — an unnamed teacher</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>AI‑Powered Pedagogy: The End of Teaching as We Know It</p>
+            <br>
+            <p>Artificial Intelligence has quietly slipped into schools, offering tools that promise to make learning more efficient and teachers more… optional. Products like ChatGPT now explain difficult concepts, answer questions, and tailor instruction to each student’s whims. The upside is presented with the same enthusiasm once reserved for the invention of the chalkboard.</p>
+            <br>
+            <p>Proponents argue that AI tutors can deliver personalized learning at scale, freeing educators from the drudgery of lesson planning. In practice, a student can type a question and receive a polished answer faster than a teacher can locate the nearest textbook. The technology thus acts as a perpetual study buddy that never tires, never asks for a coffee break, and never grades on a curve.</p>
+            <br>
+            <p>Critics, however, remind us that academic honesty is a fragile construct. When an algorithm can generate essays on demand, plagiarism detection becomes a game of “who wrote it better?” Meanwhile, students risk developing a dependency on instant answers, potentially eroding critical thinking skills that schools have been trying to nurture for centuries.</p>
+            <br>
+            <p>The lingering question is the future role of teachers. If AI can explain, answer, and personalize, what remains for human instructors? Some suggest a shift toward “facilitator” duties, such as supervising AI‑generated content and providing occasional moral support. Others fear that teachers will become glorified technical support staff, fielding tickets like “my AI refused to write my homework.”</p>
+            <br>
+            <p>“Honestly, I’m just waiting for the day the algorithm tells me I’m redundant, so I can finally take that long‑overdue vacation,” said an unnamed teacher.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
